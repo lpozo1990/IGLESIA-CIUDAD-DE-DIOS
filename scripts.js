@@ -10,3 +10,10 @@ function IraSecciones(section) {
     window.scrollTo(0, seccionDestino.offsetTop - 100)
 }
 
+const formContacto = document.querySelector('#form-contacto');
+formContacto.addEventListener('submit', (event) => {
+    event.preventDefault();
+    alert('Este formulario aún no está conectado a un servicio de envío. Por favor contáctanos directamente mientras tanto.');
+    formContacto.reset();
+});
+

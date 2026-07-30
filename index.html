@@ -113,9 +113,35 @@
   </section>
   <section id="contacto">
     <h2>Contacto</h2>
-  
-
-    
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <ul class="list-unstyled parrafos height">
+            <li class="mb-3"><strong>Dirección:</strong> <span class="text-muted">[Pendiente: agregar dirección real]</span></li>
+            <li class="mb-3"><strong>Teléfono:</strong> <span class="text-muted">[Pendiente: agregar teléfono real]</span></li>
+            <li class="mb-3"><strong>Correo electrónico:</strong> <span class="text-muted">[Pendiente: agregar correo real]</span></li>
+            <li><strong>Horarios de culto:</strong> <span class="text-muted">[Pendiente: agregar horarios reales]</span></li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <form class="parrafos height" id="form-contacto">
+            <div class="mb-3">
+              <label for="contacto-nombre" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="contacto-nombre" name="nombre" required>
+            </div>
+            <div class="mb-3">
+              <label for="contacto-email" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="contacto-email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="contacto-mensaje" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="contacto-mensaje" name="mensaje" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-outline-info fw-bold">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
   </section>
 
 
